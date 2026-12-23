@@ -47,6 +47,7 @@ eleventyExcludeFromCollections: true
              name 속성은 순수 영문으로 통일했습니다. 화면에 보이는 한글 라벨(label)은 그대로입니다.
              영문 라벨 대응표: Contact Name=담당자명, Organization=연구소명/회사명,
              PI or Team=책임교수/박사/팀명, Phone=휴대폰번호, Email=이메일주소,
+             Buyer Type=소비자구분(딜러/연구자·연구소), Payment Method=결제방식(카드/세금계산서),
              Reagent Name=문의시약명, Reagent Code=문의시약제품번호, Quantity=수량,
              Volume=용량, Note=비고/링크, Privacy Consent=개인정보동의 -->
         <div class="form-row">
@@ -75,6 +76,25 @@ eleventyExcludeFromCollections: true
           <div class="field">
             <label for="email">이메일 주소 <span class="req">*</span></label>
             <input id="email" name="Email" type="email" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="buyerType">소비자 구분</label>
+            <select id="buyerType" name="Buyer Type">
+              <option value="">선택해주세요</option>
+              <option value="딜러">딜러</option>
+              <option value="연구자/연구소">연구자 / 연구소</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="paymentMethod">결제방식</label>
+            <select id="paymentMethod" name="Payment Method">
+              <option value="">선택해주세요</option>
+              <option value="카드">카드</option>
+              <option value="세금계산서 발행">세금계산서 발행</option>
+            </select>
           </div>
         </div>
 
