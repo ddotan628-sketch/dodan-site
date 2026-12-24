@@ -5136,7 +5136,7 @@
     "catalogNo": "A16929",
     "name": "CB-1158",
     "maker": "ADOOQ Bioscience",
-    "makerSlug": "addoq-bioscience"
+    "makerSlug": "adooq-bioscience"
   },
   {
     "slug": "adipogen-ag-cn2-0033-m500",
@@ -5829,21 +5829,21 @@
     "catalogNo": "AG01XBVB",
     "name": "2-(Diphenylphosphino)-N-((S)-(6-methoxyquinolin-4-yl)((1S,2S,4S,5R)-5-vinylquinuclidin-2-yl)methyl)benzamide",
     "maker": "Angene Chemical",
-    "makerSlug": "angene-chemical"
+    "makerSlug": "angene"
   },
   {
     "slug": "angene-chemical-ag00bega",
     "catalogNo": "AG00BEGA",
     "name": "5-METHYL-2-PHENYL-PYRIDINE, 98%",
     "maker": "Angene Chemical",
-    "makerSlug": "angene-chemical"
+    "makerSlug": "angene"
   },
   {
     "slug": "angene-chemical-ag02eap9",
     "catalogNo": "AG02EAP9",
     "name": "acetic acid 3-aminophenyl ester",
     "maker": "Angene Chemical",
-    "makerSlug": "angene-chemical"
+    "makerSlug": "angene"
   },
   {
     "slug": "antibodies-online-a323178",
@@ -10645,42 +10645,42 @@
     "catalogNo": "NLM-177-1",
     "name": "Ammonium acetate (¹⁵N, 98%)",
     "maker": "Cambridge Isotope Laboratories (CIL)",
-    "makerSlug": "cambridge-isotope-laboratories"
+    "makerSlug": "cil"
   },
   {
     "slug": "cambridge-isotope-laboratories-clm-703-1",
     "catalogNo": "CLM-703-1",
     "name": "ACETYL CHLORIDE-2-13C",
     "maker": "Cambridge Isotope Laboratories (CIL)",
-    "makerSlug": "cambridge-isotope-laboratories"
+    "makerSlug": "cil"
   },
   {
     "slug": "cambridge-isotope-laboratories-dlm-10-6",
     "catalogNo": "DLM-10.6",
     "name": "Dimethyl Sulfoxide-d6 (DMSO-d6) 99.9%",
     "maker": "Cambridge Isotope Laboratories (CIL)",
-    "makerSlug": "cambridge-isotope-laboratories"
+    "makerSlug": "cil"
   },
   {
     "slug": "cambridge-isotope-laboratories-clm-287-pk",
     "catalogNo": "CLM-287-PK",
     "name": "Methyl iodide + copper wire (¹³C, 99%)",
     "maker": "Cambridge Isotope Laboratories (CIL)",
-    "makerSlug": "cambridge-isotope-laboratories"
+    "makerSlug": "cil"
   },
   {
     "slug": "cambridge-isotope-laboratories-clm-287-1",
     "catalogNo": "CLM-287-1",
     "name": "Methyl iodide + copper wire (¹³C, 99%)",
     "maker": "Cambridge Isotope Laboratories (CIL)",
-    "makerSlug": "cambridge-isotope-laboratories"
+    "makerSlug": "cil"
   },
   {
     "slug": "cambridge-isotope-laboratories-clm-1584-pk",
     "catalogNo": "CLM-1584-PK",
     "name": "Acetophenone (methyl-¹³C, 99%)",
     "maker": "Cambridge Isotope Laboratories (CIL)",
-    "makerSlug": "cambridge-isotope-laboratories"
+    "makerSlug": "cil"
   },
   {
     "slug": "capp-sp-25-c",
@@ -12423,28 +12423,28 @@
     "catalogNo": "QC-1414",
     "name": "(3S,8R,9S,10R,13S,14S)-10,13-dimethyl-17-pyridin-3-yl-2,3,4,7,8,9,11,12,14,15-decahydro-1H-cyclopenta[a]phenanthren-3-ol, 98%",
     "maker": "Combi-Blocks",
-    "makerSlug": "combi-blocks"
+    "makerSlug": "combi-block"
   },
   {
     "slug": "combi-blocks-qb-6040",
     "catalogNo": "QB-6040",
     "name": "N-Methyl-2-({3-[(E)-2-(pyridin-2-yl)ethenyl]-1H-indazol-6-yl}sulfanyl)benzamide, 98%",
     "maker": "Combi-Blocks",
-    "makerSlug": "combi-blocks"
+    "makerSlug": "combi-block"
   },
   {
     "slug": "combi-blocks-qa-4191",
     "catalogNo": "QA-4191",
     "name": "1-{4-[(3-Methylphenyl)amino]pyridine-3-sulfonyl}-3-(propan-2-yl)urea, 98%",
     "maker": "Combi-Blocks",
-    "makerSlug": "combi-blocks"
+    "makerSlug": "combi-block"
   },
   {
     "slug": "combi-blocks-ql-4013",
     "catalogNo": "QL-4013",
     "name": "1-(2-Bromophenyl)-5-oxopyrrolidine-3-carboxylic acid",
     "maker": "Combi-Blocks",
-    "makerSlug": "combi-blocks"
+    "makerSlug": "combi-block"
   },
   {
     "slug": "techcomp-nhs-1-0-ml",
@@ -14292,56 +14292,56 @@
     "catalogNo": "ALX-804-358-C100",
     "name": "[pSer36]Shc monoclonal antibody (6E10)",
     "maker": "Enzo",
-    "makerSlug": "enzo-2"
+    "makerSlug": "enzo"
   },
   {
     "slug": "enzo-2-adi-sod-111f",
     "catalogNo": "ADI-SOD-111F",
     "name": "Mn SOD polyclonal antibody",
     "maker": "Enzo",
-    "makerSlug": "enzo-2"
+    "makerSlug": "enzo"
   },
   {
     "slug": "enzo-2-adi-950-232-0001",
     "catalogNo": "ADI-950-232-0001",
     "name": "IHC PAP (mini) pen",
     "maker": "Enzo",
-    "makerSlug": "enzo-2"
+    "makerSlug": "enzo"
   },
   {
     "slug": "enzo-2-adi-900-065",
     "catalogNo": "ADI-900-065",
     "name": "Testosterone ELISA kit",
     "maker": "Enzo",
-    "makerSlug": "enzo-2"
+    "makerSlug": "enzo"
   },
   {
     "slug": "enzo-2-adi-900-008",
     "catalogNo": "ADI-900-008",
     "name": "17β-Estradiol ELISA kit",
     "maker": "Enzo",
-    "makerSlug": "enzo-2"
+    "makerSlug": "enzo"
   },
   {
     "slug": "enzo-2-alx-850-039-ki02",
     "catalogNo": "ALX-850-039-KI02",
     "name": "cell counting kit-8",
     "maker": "Enzo",
-    "makerSlug": "enzo-2"
+    "makerSlug": "enzo"
   },
   {
     "slug": "enzo-2-adi-vam-ps003-d",
     "catalogNo": "ADI-VAM-PS003-D",
     "name": "Bassoon monoclonal antibody",
     "maker": "Enzo",
-    "makerSlug": "enzo-2"
+    "makerSlug": "enzo"
   },
   {
     "slug": "enzo-2-adi-vam-ps003-f",
     "catalogNo": "ADI-VAM-PS003-F",
     "name": "Bassoon monoclonal antibody",
     "maker": "Enzo",
-    "makerSlug": "enzo-2"
+    "makerSlug": "enzo"
   },
   {
     "slug": "epigentek-a70716-100",
@@ -28026,7 +28026,7 @@
     "catalogNo": "LG16",
     "name": "Laser Safety Glasses, Gray Lenses, 41% Visible Light Transmission, Universal Style",
     "maker": "Tholabs",
-    "makerSlug": "tholabs"
+    "makerSlug": "thorlabs"
   },
   {
     "slug": "thorlabs-um15-45a",
@@ -28985,7 +28985,7 @@
     "catalogNo": "TIP30TW1-L",
     "name": "Pre-Pulled Glass Pipettes-30um/luer, 10/pack",
     "maker": "World Precision Instruments (WPI)",
-    "makerSlug": "world-precision-instruments"
+    "makerSlug": "wpi"
   },
   {
     "slug": "worthington-ls004198",

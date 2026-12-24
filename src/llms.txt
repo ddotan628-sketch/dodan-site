@@ -18,11 +18,12 @@
 
 - [홈](https://ddnlabsol.com/): 도단 소개 및 취급 분야 요약, 최신 소식
 - [회사소개](https://ddnlabsol.com/about/): 사업자 정보, 대리점·특약점 현황, 벤더/디스트리뷰터로서의 사업 영역
-- [취급분야·메이커 전체 목록](https://ddnlabsol.com/makers/): 185개 이상의 해외 시약·항체·소모품·장비 제조사(메이커) 목록, 브랜드별 개별 안내 페이지 제공
+- [취급분야·메이커 전체 목록](https://ddnlabsol.com/makers/): 1,000개 이상의 해외 시약·항체·소모품·장비 제조사(메이커) 목록, 브랜드별 개별 안내 페이지 제공
 - [위탁연구서비스(CRO)](https://ddnlabsol.com/services/): 마우스 모델 기반 동물실험 대행, 효능평가, 비임상시험 등 CRO 파트너십 안내
 - [시약 문의하기](https://ddnlabsol.com/contact/): 시약·항체·ELISA 키트·소모품·연구장비 구매 문의
 - [CRO 위탁연구 문의하기](https://ddnlabsol.com/contact-cro/): 동물실험 대행 등 위탁연구 문의
 - [공지사항](https://ddnlabsol.com/board/notices/): 대리점 계약, 신규 취급 브랜드 등 소식
+- [논문 실험재료](https://ddnlabsol.com/board/papers/): 최신 공개 논문에 쓰인 시약·소모품·장비와 제품번호를 실험 단계별로 정리한 안내
 - [납품일지](https://ddnlabsol.com/board/deliveries/): 실제 납품 사례와 제품 정보(제품 정의, 유래, 활용 실험, 시장 포지셔닝)
 - [English summary](https://ddnlabsol.com/en/): Company overview in English for international reference
 

@@ -18,6 +18,10 @@ eleventyExcludeFromCollections: true
   <url><loc>{{ site.url }}/contact-cro/</loc></url>
   <url><loc>{{ site.url }}/board/notices/</loc></url>
   <url><loc>{{ site.url }}/board/deliveries/</loc></url>
+  <url><loc>{{ site.url }}/board/papers/</loc></url>
+  {% for post in collections.papers %}
+  <url><loc>{{ site.url }}{{ post.url }}</loc></url>
+  {% endfor %}
   {% for post in collections.notices %}
   <url><loc>{{ site.url }}{{ post.url }}</loc></url>
   {% endfor %}

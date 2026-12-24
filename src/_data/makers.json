@@ -295,7 +295,7 @@
  },
  {
   "slug": "angene",
-  "name": "Angene",
+  "name": "Angene Chemical",
   "categories": [
    "chemical"
   ],
@@ -549,7 +549,7 @@
  },
  {
   "slug": "cayman",
-  "name": "Cayman",
+  "name": "Cayman Chemical",
   "categories": [
    "chemical",
    "reagent",
@@ -629,9 +629,10 @@
  },
  {
   "slug": "cil",
-  "name": "CIL",
+  "name": "Cambridge Isotope Laboratories (CIL)",
   "categories": [
-   "chemical"
+   "chemical",
+   "reagent"
   ],
   "desc": "미국 마사추세츠주에 본사를 두고 설립된 Cambridge Isotope Laboratories(CIL)는 안정 동위원소(Stable Isotopes) 및 동위원소 표지 화합물(Isotope-labeled compounds) 생산 분야에서 세계적인 독점력을 자랑하는 글로벌 선도 기업입니다. 주요 판매 품목은 탄소(${}^{13}\\text{C}$), 수소(중수소, ${}^{2}\\text{H}$), 질소(${}^{15}\\text{N}$), 산소(${}^{18}\\text{O}$) 등 방사성 낙동이 없는 고순도 안정 동위원소로 표지된 연구용 생화학 물질, 환경 분석용 표준물질, 대사체학 및 단백질체학 연구용 시약, 그리고 중수(${}\\text{D}_2\\text{O}$) 등을 아우릅니다. 타의 추종을 불허하는 압도적인 동위원소 분리 및 유기 합성 기술력을 바탕으로 전 세계 최상급 품질 표준과 규격(ISO 13485, cGMP 등)을 충족하는 수만 종의 제품을 공급하는 것이 핵심 강점입니다. 이를 바탕으로 현재 전 세계 제약사, 신약 개발 연구소, 환경 규제 기관, 그리고 첨단 질량분석(MS) 및 핵자기공명(NMR) 분석 현장에서 '대체 불가능한 동위원소 분석 및 추적 연구의 절대적 표준'으로 굳건히 포지셔닝하고 있습니다",
   "tag": "취급처",
@@ -671,7 +672,7 @@
  },
  {
   "slug": "combi-block",
-  "name": "Combi block",
+  "name": "Combi-Blocks",
   "categories": [
    "chemical",
    "reagent"
@@ -861,19 +862,6 @@
   "initial": "ED"
  },
  {
-  "slug": "effendorf",
-  "name": "effendorf",
-  "categories": [
-   "instrument",
-   "consumable"
-  ],
-  "desc": "독일 함부르크에 글로벌 본사를 두고 있는 Eppendorf는 1945년 설립 이래 전 세계 생명과학 연구실과 바이오 의약품 생산 현장에서 필수적인 프리미엄 실험실 장비와 소모품을 공급해 온 글로벌 리딩 기업입니다. 주요 판매 품목은 전 세계 랩의 표준이 된 '에펜도르프 튜브(Eppendorf Tube)'를 비롯하여, 정밀 피펫(Research plus 등), 고성능 원심분리기, 세포 배양 인큐베이터, 그리고 자동화 분주 시스템들을 아우릅니다. 수십 년간 축적된 정밀 기계 가공 기술과 인체공학적 디자인, 그리고 시료 오염을 원천 차단하는 탁월한 품질 신뢰도를 갖추고 있는 것이 핵심 강점입니다. 이를 바탕으로 현재 전 세계 모든 대학 생물학 랩, 병원 진단검사의학과, 그리고 제약사 연구소 현장에서 '실험실 기초 장비와 피펫팅 문화의 절대적인 기준을 제시하는 생명과학 인프라의 골드 스탠다드'로 굳건히 포지셔닝하고 있습니다.",
-  "tag": "취급처",
-  "logo": "effendorf.jpeg",
-  "website": "https://www.eppendorf.com/",
-  "initial": "EF"
- },
- {
   "slug": "eksma-optics",
   "name": "Eksma Optics",
   "categories": [
@@ -945,7 +933,7 @@
  },
  {
   "slug": "enzo",
-  "name": "ENZO",
+  "name": "Enzo Life Sciences",
   "categories": [
    "antibody",
    "elisa",
@@ -955,21 +943,6 @@
   "desc": "미국 뉴욕주 파밍데일에 본사를 두고 있는 Enzo Life Sciences는 세포 사멸(Apoptosis), 신호전달, 대사 질환, 그리고 표적 발굴 연구 분야에 특화된 고품질 생명과학 연구용 시약과 분석 키트를 공급하는 글로벌 전문 기업입니다. 주요 판매 품목은 각종 효소 활성 및 세포 독성 측정 어세이 키트, 고감도 ELISA 키트, 항체, 재조합 단백질, 그리고 형광 프로브 및 소분자 화합물들을 아우릅니다. 특히 독자적인 표지 기술(Labeling & Detection)과 세포 생물학적 메커니즘 분석에 최적화된 고감도 검출 시스템 개발에서 뛰어난 원천 기술력을 보유하고 있는 것이 핵심 강점입니다. 이를 바탕으로 현재 전 세계 제약사, 바이오 벤처, 그리고 대학 연구실의 암 생물학 및 면역학 연구 현장에서 '세포 기능 분석과 신호전달 연구를 위한 신뢰받는 프리미엄 시약 파트너'로 굳건히 포지셔닝하고 있습니다.",
   "tag": "취급처",
   "logo": "ENZO.png",
-  "website": "https://www.enzo.com/",
-  "initial": "EN"
- },
- {
-  "slug": "enzo-2",
-  "name": "Enzo",
-  "categories": [
-   "antibody",
-   "elisa",
-   "reagent",
-   "chemical"
-  ],
-  "desc": "미국 뉴욕주 파밍데일에 본사를 두고 있는 Enzo Life Sciences는 세포 사멸(Apoptosis), 신호전달, 대사 질환, 그리고 표적 발굴 연구 분야에 특화된 고품질 생명과학 연구용 시약과 분석 키트를 공급하는 글로벌 전문 기업입니다. 주요 판매 품목은 각종 효소 활성 및 세포 독성 측정 어세이 키트, 고감도 ELISA 키트, 항체, 재조합 단백질, 그리고 형광 프로브 및 소분자 화합물들을 아우릅니다. 특히 독자적인 표지 기술(Labeling & Detection)과 세포 생물학적 메커니즘 분석에 최적화된 고감도 검출 시스템 개발에서 뛰어난 원천 기술력을 보유하고 있는 것이 핵심 강점입니다. 이를 바탕으로 현재 전 세계 제약사, 바이오 벤처, 그리고 대학 연구실의 암 생물학 및 면역학 연구 현장에서 '세포 기능 분석과 신호전달 연구를 위한 신뢰받는 프리미엄 시약 파트너'로 굳건히 포지셔닝하고 있습니다.",
-  "tag": "취급처",
-  "logo": "Enzo.png",
   "website": "https://www.enzo.com/",
   "initial": "EN"
  },
@@ -1495,8 +1468,8 @@
   "initial": "MY"
  },
  {
-  "slug": "nanoent다",
-  "name": "NanoEnt다",
+  "slug": "nanoent",
+  "name": "NanoEnTek",
   "categories": [
    "instrument",
    "consumable"
@@ -2149,18 +2122,6 @@
   "initial": "TH"
  },
  {
-  "slug": "tholabs",
-  "name": "Tholabs",
-  "categories": [
-   "optics"
-  ],
-  "desc": "미국 뉴저지주 뉴턴에 글로벌 본사를 두고 있는 Thorlabs는 1989년 설립 이래 전 세계 광학, 포토닉스(Photonics), 그리고 레이저 연구 현장에서 필수적인 광학 부품과 실험용 하드웨어를 공급해 온 글로벌 리딩 기업입니다. 주요 판매 품목은 정밀 광학 렌즈, 거울, 프리즘을 비롯하여 레이저 다이오드, 광학 테이블, 브레드보드, 그리고 각종 광 실험용 기계식 마운트 및 측정 장비들을 아우릅니다. 연구원들이 실험실에서 필요로 하는 방대한 양의 광학 부품을 자체 제조하여 합리적인 가격에 즉시 공급하는 압도적인 재고 인프라와 뛰어난 기술 지원 체계를 갖추고 있는 것이 핵심 강점입니다. 이를 바탕으로 현재 전 세계 대학 광학·물리학과 랩, 첨단 레이저 연구소, 그리고 광전자 소자 개발 현장에서 '광학 실험실의 모든 인프라와 부품을 책임지는 대체 불가능한 광 포토닉스의 골드 스탠다드'로 굳건히 포지셔닝하고 있습니다.",
-  "tag": "취급처",
-  "logo": "Tholabs.png",
-  "website": "https://www.thorlabs.com/",
-  "initial": "TH"
- },
- {
   "slug": "tocris",
   "name": "Tocris",
   "categories": [
@@ -2199,7 +2160,7 @@
  },
  {
   "slug": "vector",
-  "name": "Vector",
+  "name": "Vector Laboratories",
   "categories": [
    "reagent"
   ],
@@ -2413,7 +2374,7 @@
    "optics",
    "instrument"
   ],
-  "desc": "1989년 설립되어 미국 뉴저지주 뉴턴(Newton)에 본사를 둔 Thorlabs는 연구·제조·바이오메디컬 분야를 위한 포토닉스 장비를 설계부터 생산까지 직접 수행하는 수직 계열화된 광학 전문 기업입니다. 주요 판매 품목은 레이저·광원, 렌즈·미러·필터 등 광학 부품, 광섬유 소자, 광변조기, 광검출기·과학용 카메라, 분광분석기·파장계 등 2만 종이 넘는 포토닉스 제품군을 아우릅니다. 미국, 영국, 독일, 일본, 중국 등 세계 각지에 생산·영업 거점을 두고 있는 폭넓은 제품 카탈로그가 핵심 강점입니다. 이를 바탕으로 연구용 광학·포토닉스 구성품 분야에서 가장 폭넓은 라인업을 갖춘 표준 공급사로 포지셔닝하고 있습니다.",
+  "desc": "미국 뉴저지주 뉴턴에 글로벌 본사를 두고 있는 Thorlabs는 1989년 설립 이래 전 세계 광학, 포토닉스(Photonics), 그리고 레이저 연구 현장에서 필수적인 광학 부품과 실험용 하드웨어를 공급해 온 글로벌 리딩 기업입니다. 주요 판매 품목은 정밀 광학 렌즈, 거울, 프리즘을 비롯하여 레이저 다이오드, 광학 테이블, 브레드보드, 그리고 각종 광 실험용 기계식 마운트 및 측정 장비들을 아우릅니다. 연구원들이 실험실에서 필요로 하는 방대한 양의 광학 부품을 자체 제조하여 합리적인 가격에 즉시 공급하는 압도적인 재고 인프라와 뛰어난 기술 지원 체계를 갖추고 있는 것이 핵심 강점입니다. 이를 바탕으로 현재 전 세계 대학 광학·물리학과 랩, 첨단 레이저 연구소, 그리고 광전자 소자 개발 현장에서 '광학 실험실의 모든 인프라와 부품을 책임지는 대체 불가능한 광 포토닉스의 골드 스탠다드'로 굳건히 포지셔닝하고 있습니다.",
   "tag": "취급처",
   "logo": "Thorlabs.png",
   "website": "https://www.thorlabs.com",
@@ -2567,9 +2528,10 @@
   "slug": "adooq-bioscience",
   "name": "Adooq Bioscience",
   "categories": [
-   "reagent"
+   "reagent",
+   "chemical"
   ],
-  "desc": "Adooq Bioscience은(는) 연구용 시약·바이오케미칼 제품을 공급하는 해외 서플라이어입니다.",
+  "desc": "ADOOQ Bioscience(유통명 ADDOQ)는 세포 신호전달 경로 연구에 사용되는 고순도 생리활성 저분자 화합물을 전문적으로 공급하는 기업입니다. 주력 판매 품목은 키나아제 억제제, 수용체 작용제·길항제(글루코코르티코이드 수용체, 시그마 수용체, NMDA 수용체 등), HDAC 억제제, RIP1 억제제 등 세포 신호전달 연구용 시약 라이브러리입니다. 특정 신호전달 표적에 선택적으로 작용하는 다양한 저분자 화합물을 폭넓게 갖추고 있는 것이 핵심 강점입니다. 이를 바탕으로 세포 신호전달 메커니즘을 연구하는 분자생물학 및 약리학 연구자들에게 '생리활성 화합물 전문 파트너'로 포지셔닝하고 있습니다.",
   "tag": "취급처",
   "logo": "adooq-bioscience.png",
   "website": "https://www.adooq.com",
@@ -2681,18 +2643,6 @@
   "tag": "취급처",
   "logo": "anchor-molecular.png",
   "website": null,
-  "initial": "AN"
- },
- {
-  "slug": "angene-chemical",
-  "name": "Angene Chemical",
-  "categories": [
-   "chemical"
-  ],
-  "desc": "영국에 본사를 둔 의약화학(medicinal chemistry) 빌딩블록 및 위탁합성(custom synthesis) 전문 기업입니다.",
-  "tag": "취급처",
-  "logo": null,
-  "website": "https://www.angenechemical.com",
   "initial": "AN"
  },
  {
@@ -3085,7 +3035,7 @@
   "categories": [
    "reagent"
   ],
-  "desc": "미국 캘리포니아주 플레즌턴(Pleasanton)에 본사를 둔 항체·ELISA 키트 전문 제조사로, 2025년 창립 25주년을 맞았습니다.",
+  "desc": "Boster Bio(Boster Biological Technology)는 미국 캘리포니아 주 플레즌턴(Pleasanton) 소재의 항체·ELISA 키트 전문 제조사입니다.",
   "tag": "취급처",
   "logo": "boster-bio.png",
   "website": "https://www.bosterbio.com",
@@ -3125,18 +3075,6 @@
   "tag": "취급처",
   "logo": "canvax.png",
   "website": null,
-  "initial": "CA"
- },
- {
-  "slug": "cayman-chemical",
-  "name": "Cayman Chemical",
-  "categories": [
-   "chemical"
-  ],
-  "desc": "미국 미시간주 앤아버(Ann Arbor)에 본사를 둔 생화학 시약·연구용 화합물 전문 제조사입니다.",
-  "tag": "취급처",
-  "logo": null,
-  "website": "https://www.caymanchem.com",
   "initial": "CA"
  },
  {
@@ -3299,18 +3237,6 @@
   "logo": "cloud-clone.png",
   "website": "https://cloud-clone.com",
   "initial": "CL"
- },
- {
-  "slug": "combi-blocks",
-  "name": "Combi-Blocks",
-  "categories": [
-   "reagent"
-  ],
-  "desc": "유기합성용 빌딩블록(building block) 화합물을 전문으로 공급하는 기업입니다.",
-  "tag": "취급처",
-  "logo": null,
-  "website": "https://combi-blocks.com",
-  "initial": "CO"
  },
  {
   "slug": "conju-probe",
@@ -4446,7 +4372,7 @@
   "categories": [
    "reagent"
   ],
-  "desc": "미국 캘리포니아주 칼스배드(Carlsbad)에 본사를 둔 1차세포(primary cell) 배양 전문기업입니다.",
+  "desc": "ScienCell Research Laboratories는 미국 캘리포니아 주 칼스배드(Carlsbad) 소재의 1차 세포배양(primary cell culture) 제품 전문 제조사입니다.",
   "tag": "취급처",
   "logo": "sciencell-research-laboratories.jpg",
   "website": "https://www.sciencellonline.com",
@@ -4619,18 +4545,6 @@
   "logo": "us-biological.png",
   "website": "https://www.usbio.net",
   "initial": "US"
- },
- {
-  "slug": "vector-laboratories",
-  "name": "Vector Laboratories",
-  "categories": [
-   "reagent"
-  ],
-  "desc": "미국 캘리포니아주 벌링게임(Burlingame)에 본사를 둔 면역조직화학(IHC) 염색 키트 전문기업입니다.",
-  "tag": "취급처",
-  "logo": "vector-laboratories.png",
-  "website": "https://vectorlabs.com",
-  "initial": "VE"
  },
  {
   "slug": "virogen",
@@ -5043,11 +4957,12 @@
  },
  {
   "slug": "wpi",
-  "name": "World Precision Instruments",
+  "name": "World Precision Instruments (WPI)",
   "categories": [
-   "instrument"
+   "instrument",
+   "consumable"
   ],
-  "desc": "미국 플로리다 사라소타(Sarasota)에 본사를 둔 World Precision Instruments(WPI)는 생리학 및 전기생리학 연구에 특화된 정밀 연구장비를 전문적으로 생산하는 기업입니다. 주력 판매 품목은 전기생리 측정 시스템, 미세주입(Microinjection) 장치, 수술용 정밀기구 등 신경과학·생리학 실험에 필요한 전문 장비입니다. 폭넓고 세분화된 전문 장비 카탈로그를 통해 틈새 연구 기법까지 지원하는 것이 핵심 강점입니다. 이를 바탕으로 신경과학·생리학 연구자들에게 '전기생리·생리학 연구장비 전문 파트너'로 포지셔닝하고 있습니다.",
+  "desc": "미국 플로리다주 사라소타(Sarasota)에 기반을 둔 World Precision Instruments(WPI)는 생리학 및 신경과학 연구용 정밀기기를 전문적으로 제조하는 기업입니다. 주력 판매 품목은 미세전극(microelectrode), 마이크로인젝션 시스템, 정밀 주사·관류 펌프 등 살아있는 조직과 세포를 다루는 전기생리학 실험에 필수적인 기기이며, 연구자의 세부 실험 조건에 맞춘 다양한 커스터마이징 옵션을 제공합니다. 전기생리학 및 미세 조작 분야에 특화된 깊은 기술력과 폭넓은 액세서리 라인업이 핵심 강점입니다. 이를 바탕으로 신경과학 및 생리학 연구자들에게 신뢰할 수 있는 '정밀 연구기기 전문 파트너'로 포지셔닝하고 있습니다.",
   "tag": "취급처",
   "logo": null,
   "website": "https://www.wpiinc.com",
@@ -5374,19 +5289,6 @@
   "logo": null,
   "website": "https://www.addexbio.com",
   "initial": "AB"
- },
- {
-  "slug": "addoq-bioscience",
-  "name": "ADOOQ Bioscience",
-  "categories": [
-   "chemical",
-   "reagent"
-  ],
-  "desc": "ADOOQ Bioscience(유통명 ADDOQ)는 세포 신호전달 경로 연구에 사용되는 고순도 생리활성 저분자 화합물을 전문적으로 공급하는 기업입니다. 주력 판매 품목은 키나아제 억제제, 수용체 작용제·길항제(글루코코르티코이드 수용체, 시그마 수용체, NMDA 수용체 등), HDAC 억제제, RIP1 억제제 등 세포 신호전달 연구용 시약 라이브러리입니다. 특정 신호전달 표적에 선택적으로 작용하는 다양한 저분자 화합물을 폭넓게 갖추고 있는 것이 핵심 강점입니다. 이를 바탕으로 세포 신호전달 메커니즘을 연구하는 분자생물학 및 약리학 연구자들에게 '생리활성 화합물 전문 파트너'로 포지셔닝하고 있습니다.",
-  "tag": "취급처",
-  "logo": null,
-  "website": "https://www.adooq.com",
-  "initial": "AQ"
  },
  {
   "slug": "advanced-biomatrix",
@@ -6765,19 +6667,6 @@
   "initial": "VT"
  },
  {
-  "slug": "world-precision-instruments",
-  "name": "World Precision Instruments (WPI)",
-  "categories": [
-   "instrument",
-   "consumable"
-  ],
-  "desc": "미국 플로리다주 사라소타(Sarasota)에 기반을 둔 World Precision Instruments(WPI)는 생리학 및 신경과학 연구용 정밀기기를 전문적으로 제조하는 기업입니다. 주력 판매 품목은 미세전극(microelectrode), 마이크로인젝션 시스템, 정밀 주사·관류 펌프 등 살아있는 조직과 세포를 다루는 전기생리학 실험에 필수적인 기기이며, 연구자의 세부 실험 조건에 맞춘 다양한 커스터마이징 옵션을 제공합니다. 전기생리학 및 미세 조작 분야에 특화된 깊은 기술력과 폭넓은 액세서리 라인업이 핵심 강점입니다. 이를 바탕으로 신경과학 및 생리학 연구자들에게 신뢰할 수 있는 '정밀 연구기기 전문 파트너'로 포지셔닝하고 있습니다.",
-  "tag": "취급처",
-  "logo": null,
-  "website": "https://www.wpiinc.com",
-  "initial": "WP"
- },
- {
   "slug": "xpressbio",
   "name": "XpressBio (Express Biotech International)",
   "categories": [
@@ -6864,19 +6753,6 @@
   "logo": null,
   "website": "https://www.worthington-biochem.com",
   "initial": "WO"
- },
- {
-  "slug": "cambridge-isotope-laboratories",
-  "name": "Cambridge Isotope Laboratories (CIL)",
-  "categories": [
-   "reagent",
-   "chemical"
-  ],
-  "desc": "미국 매사추세츠주에 기반을 둔 Cambridge Isotope Laboratories(CIL)는 안정동위원소(stable isotope) 표지 화합물을 전문적으로 생산하는 생명과학·화학 기업입니다. 주력 판매 품목은 중수소화(deuterated) 용매, NMR 분광분석용 표준물질, 그리고 질량분석(LC-MS/GC-MS)용 안정동위원소 내부표준물질이며, 대사체학(metabolomics) 및 단백질체학 연구에 필수적인 시약을 공급하고 있습니다. 폭넓은 동위원소 표지 화합물 카탈로그와 높은 동위원소 농축도를 갖춘 제품 신뢰성이 핵심 강점입니다. 이를 바탕으로 NMR 및 질량분석 기반 연구를 수행하는 화학·생명과학 연구자들에게 신뢰할 수 있는 '안정동위원소 시약 전문 파트너'로 포지셔닝하고 있습니다.",
-  "tag": "취급처",
-  "logo": null,
-  "website": "https://www.isotope.com",
-  "initial": "CI"
  },
  {
   "slug": "antibodies-online",
@@ -7600,18 +7476,6 @@
   "initial": "BI"
  },
  {
-  "slug": "boster",
-  "name": "Boster",
-  "categories": [
-   "reagent"
-  ],
-  "desc": "Boster Bio(Boster Biological Technology)는 미국 캘리포니아 주 플레즌턴(Pleasanton) 소재의 항체·ELISA 키트 전문 제조사입니다.",
-  "tag": "취급처",
-  "logo": null,
-  "website": "https://www.bosterbio.com",
-  "initial": "BO"
- },
- {
   "slug": "molecular-innovations",
   "name": "Molecular Innovations",
   "categories": [
@@ -7646,18 +7510,6 @@
   "logo": null,
   "website": null,
   "initial": "QU"
- },
- {
-  "slug": "sciencell",
-  "name": "ScienCell",
-  "categories": [
-   "reagent"
-  ],
-  "desc": "ScienCell Research Laboratories는 미국 캘리포니아 주 칼스배드(Carlsbad) 소재의 1차 세포배양(primary cell culture) 제품 전문 제조사입니다.",
-  "tag": "취급처",
-  "logo": null,
-  "website": "https://sciencellonline.com",
-  "initial": "SC"
  },
  {
   "slug": "cal-bioreagents",
@@ -8321,7 +8173,7 @@
  },
  {
   "slug": "excenen-pharma-tech",
-  "name": "Excenen Pharma & Tech",
+  "name": "Excenen PharmaTech",
   "categories": [
    "reagent"
   ],
@@ -10730,18 +10582,6 @@
   "logo": null,
   "website": null,
   "initial": "EL"
- },
- {
-  "slug": "excenen-pharmatech",
-  "name": "Excenen PharmaTech",
-  "categories": [
-   "reagent"
-  ],
-  "desc": "중국에 소재한 원료의약품(API) 및 의약품 중간체 공급업체입니다.",
-  "tag": "취급처",
-  "logo": null,
-  "website": null,
-  "initial": "EX"
  },
  {
   "slug": "promab-biotechnologies",

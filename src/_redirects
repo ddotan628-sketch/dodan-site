@@ -1,3 +1,32 @@
 # Cloudflare Pages redirects
 # 필요 시 www ↔ 루트 도메인 리다이렉트 등을 이곳에 추가하세요.
 # 예: https://www.ddnlabsol.com/* https://ddnlabsol.com/:splat 301!
+
+# 중복 메이커 페이지 통합
+/makers/angene-chemical/ /makers/angene/ 301
+/makers/angene-chemical /makers/angene/ 301
+/makers/cayman-chemical/ /makers/cayman/ 301
+/makers/cayman-chemical /makers/cayman/ 301
+/makers/combi-blocks/ /makers/combi-block/ 301
+/makers/combi-blocks /makers/combi-block/ 301
+/makers/enzo-2/ /makers/enzo/ 301
+/makers/enzo-2 /makers/enzo/ 301
+/makers/vector-laboratories/ /makers/vector/ 301
+/makers/vector-laboratories /makers/vector/ 301
+/makers/addoq-bioscience/ /makers/adooq-bioscience/ 301
+/makers/addoq-bioscience /makers/adooq-bioscience/ 301
+/makers/boster/ /makers/boster-bio/ 301
+/makers/boster /makers/boster-bio/ 301
+/makers/effendorf/ /makers/eppendorf/ 301
+/makers/effendorf /makers/eppendorf/ 301
+/makers/tholabs/ /makers/thorlabs/ 301
+/makers/tholabs /makers/thorlabs/ 301
+/makers/excenen-pharmatech/ /makers/excenen-pharma-tech/ 301
+/makers/excenen-pharmatech /makers/excenen-pharma-tech/ 301
+/makers/cambridge-isotope-laboratories/ /makers/cil/ 301
+/makers/cambridge-isotope-laboratories /makers/cil/ 301
+/makers/sciencell/ /makers/sciencell-research-laboratories/ 301
+/makers/sciencell /makers/sciencell-research-laboratories/ 301
+/makers/world-precision-instruments/ /makers/wpi/ 301
+/makers/world-precision-instruments /makers/wpi/ 301
+/makers/nanoent%EB%8B%A4/ /makers/nanoent/ 301

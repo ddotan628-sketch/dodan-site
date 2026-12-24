@@ -53,3 +53,18 @@ collections:
         name: "body"
         widget: "markdown"
         hint: "글자 색: [색=빨강]문구[/색] (빨강/주황/노랑/초록/파랑/남색/보라/분홍/검정/회색/갈색 또는 #ff6600 같은 색상코드) · 글자 크기: [크기=크게]문구[/크기] (작게/보통/크게/아주크게 또는 20px)"
+
+  - name: "papers"
+    label: "논문 실험재료"
+    label_singular: "논문 실험재료 글"
+    folder: "src/board/papers"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "제목", name: "title", widget: "string" }
+      - { label: "날짜", name: "date", widget: "datetime" }
+      - { label: "연구 분야", name: "productName", widget: "string", required: false, hint: "예: 오가노이드, 세포배양, 단백질 분석. 목록의 배지로 표시됩니다." }
+      - { label: "목록 요약 (한 줄)", name: "summary", widget: "text", required: false, hint: "검색 결과에도 표시됩니다." }
+      - { label: "대표 이미지", name: "image", widget: "image", required: false, hint: "직접 찍은 제품 사진을 권장합니다. 논문 그림은 쓰지 마세요." }
+      - { label: "논문 주소(DOI)", name: "doi", widget: "string", required: false }
+      - { label: "본문", name: "body", widget: "markdown" }

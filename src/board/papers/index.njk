@@ -1,0 +1,47 @@
+---
+layout: base.njk
+title: "논문 실험재료"
+description: "최신 공개 논문에 쓰인 시약, 소모품, 장비와 제품번호를 실험 단계별로 정리했습니다. 같은 실험을 준비하는 연구자를 위한 안내입니다."
+eleventyExcludeFromCollections: true
+tags: []
+---
+<section class="hero" style="padding-bottom:0;">
+  <div class="hero__wrap" style="grid-template-columns:1fr; padding-bottom:56px;">
+    <div class="hero__copy">
+      <span class="hero__eyebrow">Materials from Papers</span>
+      <h1>논문 실험재료</h1>
+      <p class="hero__desc">같은 실험을 해보려는 연구자를 위해, 공개 논문에 쓰인 시약·소모품·장비와 제품번호를 단계별로 정리합니다.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="board-head">
+      <div class="section-head left" style="margin-bottom:0;">
+        <span class="kicker">Papers</span>
+        <h2>논문별 재료 목록</h2>
+      </div>
+    </div>
+    <div class="board-list">
+      {% for post in collections.papers %}
+      <a class="board-item" href="{{ post.url }}">
+        <span class="board-item__thumb">
+          {% if post.data.image %}
+          <img src="{{ post.data.image }}" alt="" loading="lazy">
+          {% else %}
+          <span class="board-item__thumb-fallback">{{ (post.data.productName or post.data.title) | first }}</span>
+          {% endif %}
+        </span>
+        <span class="board-item__content">
+          <span class="board-item__badge">{{ post.data.productName or "납품사례" }}</span>
+          <span class="board-item__title">{{ post.data.title }}{% if post.data.summary %}<span class="excerpt">{{ post.data.summary }}</span>{% endif %}</span>
+        </span>
+        <span class="board-item__date">{{ post.date | koDate }}</span>
+      </a>
+      {% else %}
+      <div class="board-empty">아직 등록된 글이 없습니다.</div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

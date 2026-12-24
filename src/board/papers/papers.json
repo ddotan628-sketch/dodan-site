@@ -1,0 +1,6 @@
+{
+  "layout": "post.njk",
+  "tags": "papers",
+  "boardLabel": "논문 실험재료",
+  "boardPath": "/board/papers/"
+}
